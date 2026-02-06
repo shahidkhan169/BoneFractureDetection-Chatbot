@@ -1,0 +1,46 @@
+# =========================
+# ENV / SECRETS
+# =========================
+langchain/.env
+langchain/.env.*
+.env
+
+# =========================
+# PYTHON (langchain backend)
+# =========================
+langchain/__pycache__/
+langchain/**/*.pyc
+langchain/**/*.pyo
+
+# Virtual environment
+langchain/venv/
+langchain/.venv/
+
+# Logs
+langchain/*.log
+
+# =========================
+# NODE / REACT / VITE (Bone.UI frontend)
+# =========================
+Bone.UI/node_modules
+Bone.UI/dist/
+Bone.UI/.vite/
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# EDITORS / IDEs
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# DEBUG LOGS
+# =========================
+Bone.UI/npm-debug.log*
+Bone.UI/yarn-debug.log*
+Bone.UI/yarn-error.log*
